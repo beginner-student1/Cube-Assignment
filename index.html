@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>GTG Perfumes</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="top-section">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">GTG</div>
+        <nav class="nav">
+          <a href="#">Home</a>
+          <a href="#">Shop ▼</a>
+          <a href="#">Fragrances</a>
+          <a href="#">About Us</a>
+          <a href="#">Blog</a>
+          <a href="#">Contact</a>
+        </nav>
+        <div class="right">
+          <span class="search">
+            <img src="./assets/images/Navbar/fi_2811790.png" alt="Search" loading="lazy">
+          </span>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge">
+          <img src="./assets/images/Medal.png" alt="Award badge" loading="lazy">
+          Awarded the best perfume in the world
+        </div>
+        <h1>Live your best life.</h1>
+        <div class="stats-row">
+          <img src="./assets/Web Development Assignment (1)/Frame 1000004263.svg" alt="" loading="lazy">
+          <img src="./assets/Web Development Assignment (1)/Frame 1000004264.png" alt="" loading="lazy">
+          <img src="./assets/Web Development Assignment (1)/Frame 1000004266.png" alt="" loading="lazy">
+        </div>
+        <button class="shop-btn">Shop Now</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUCT -->
+  <section class="product-section">
+    <div class="product-container">
+      <!-- LEFT -->
+      <div class="left-side">
+        <div class="main-img-box">
+          <img id="mainImg" src="assets/images/prod/pic2.png" alt="Main product image" loading="lazy">
+          <button onclick="prevImg()" aria-label="Previous image">
+            <img src="assets/images/prod/Button.svg" alt="" loading="lazy">
+          </button>
+          <button onclick="nextImg()" aria-label="Next image">
+            <img src="assets/images/prod/Button-1.svg" alt="" loading="lazy">
+          </button>
+        </div>
+        <div class="dots">
+          <span onclick="setImg(0)" aria-label="Image 1"></span>
+          <span onclick="setImg(1)" aria-label="Image 2"></span>
+          <span onclick="setImg(2)" aria-label="Image 3"></span>
+        </div>
+        <div class="thumbs">
+          <img src="assets/images/prod/scent2.png" onclick="setImg(0)" alt="Thumbnail 1" loading="lazy">
+          <img src="assets/images/prod/orng.png" onclick="setImg(1)" alt="Thumbnail 2" loading="lazy">
+          <img src="assets/images/prod/orng-prod.png" onclick="setImg(2)" alt="Thumbnail 3" loading="lazy">
+          <img src="assets/images/prod/flower-prod.png" onclick="setImg(3)" alt="Thumbnail 4" loading="lazy">
+          <img src="assets/images/prod/scent2.png" onclick="setImg(0)" alt="Thumbnail 5" loading="lazy">
+          <img src="assets/images/prod/orng.png" onclick="setImg(1)" alt="Thumbnail 6" loading="lazy">
+          <img src="assets/images/prod/orng-prod.png" onclick="setImg(2)" alt="Thumbnail 7" loading="lazy">
+          <img src="assets/images/prod/flower-prod.png" onclick="setImg(3)" alt="Thumbnail 8" loading="lazy">
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right-side">
+        <div>
+          <h2>GTG Perfumes</h2>
+          <p><img src="assets/images/prod/star.png" alt="" loading="lazy"> 4.7 (999+ reviews)</p>
+          <p>Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance.</p>
+        </div>
+        <div id="pop">Most Popular</div>
+
+        <div class="card">
+          <label>
+            <input type="radio" name="plan" checked onclick="togglePlan('single')">
+            Single Subscription - $99.99
+          </label>
+          <hr>
+
+          <!-- WRAP CONTENT -->
+          <div class="plan-content active" id="singleContent">
+            <h4>Choose a Fragrance</h4>
+            <div class="fragrance">
+              <img src="assets/images/prod/Group 1000004010.png" onclick="selectFragrance('f1')" alt="Fragrance 1"
+                loading="lazy">
+              <img src="assets/images/prod/Group 1000003982.png" onclick="selectFragrance('f2')" alt="Fragrance 2"
+                loading="lazy">
+              <img src="assets/images/prod/Group 1000003981.png" onclick="selectFragrance('f3')" alt="Fragrance 3"
+                loading="lazy">
+            </div>
+            <p class="included-title">What's Included:</p>
+            <div id="prod">
+              <div id="singleBox">
+                <img src="assets/images/prod/pic3.png" alt="Single bottle" loading="lazy">
+              </div>
+              <div id="nextbox">
+                <img src="assets/images/prod/group3.png" alt="Sampler" loading="lazy">
+              </div>
+            </div>
+            <div id="detail">
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> 1 bottle shipped monthly</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> <b>Free</b> Sampler</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> <b>50% OFF Shipping</b></p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> Pause or Cancel Anytime</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> 28 Day Guarantee</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="subscription-card" id="doubleCard">
+          <label>
+            <input type="radio" name="plan" onclick="togglePlan('double')">
+            Double Subscription - $169.99
+          </label>
+          <hr>
+
+          <div class="plan-content" id="doubleContent">
+            <h4>Choose a Fragrance</h4>
+            <div class="fragrance">
+              <img src="assets/images/prod/Group 1000004010.png" alt="Fragrance 1" loading="lazy">
+              <img src="assets/images/prod/Group 1000003982.png" alt="Fragrance 2" loading="lazy">
+              <img src="assets/images/prod/Group 1000003981.png" alt="Fragrance 3" loading="lazy">
+            </div>
+            <p class="included-title">What's Included:</p>
+            <div id="prod-double">
+              <div style="display: flex; gap: 20px;">
+                <div><img src="assets/images/prod/pic3.png" alt="Bottle 1" loading="lazy"></div>
+                <div><img src="assets/images/prod/pic3.png" alt="Bottle 2" loading="lazy"></div>
+              </div>
+            </div>
+            <div id="detail-double">
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> 2 bottles shipped monthly</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> <b>Free</b> Sampler x2</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> <b>Free Shipping</b></p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> Pause or Cancel Anytime</p>
+              <p><img src="assets/images/prod/Vector.png" alt="" loading="lazy"> 28 Day Guarantee</p>
+            </div>
+          </div>
+        </div>
+        <a id="cartBtn" href="#">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection">
+    <div class="collection-container">
+      <div class="collection-left">
+        <h2>Our Collection</h2>
+        <div class="accordion">
+          <div class="card active">
+            <div class="card-header" onclick="toggleCard(this)" tabindex="0" role="button" aria-expanded="true">
+              <h3>Signature Scents</h3>
+              <span>−</span>
+            </div>
+            <p>Discover our curated line...</p>
+          </div>
+          <div class="card">
+            <div class="card-header" onclick="toggleCard(this)" tabindex="0" role="button" aria-expanded="false">
+              <h3>Signature Scents</h3>
+              <span>+</span>
+            </div>
+            <p>Content here</p>
+          </div>
+          <div class="card">
+            <div class="card-header" onclick="toggleCard(this)" tabindex="0" role="button" aria-expanded="false">
+              <h3>Signature Scents</h3>
+              <span>+</span>
+            </div>
+            <p>Content here</p>
+          </div>
+          <div class="card">
+            <div class="card-header" onclick="toggleCard(this)" tabindex="0" role="button" aria-expanded="false">
+              <h3>Signature Scents</h3>
+              <span>+</span>
+            </div>
+            <p>Content here</p>
+          </div>
+        </div>
+      </div>
+      <div class="collection-right">
+        <img src="assets/images/collect/Frame 1000003856.png" alt="Collection showcase" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats-container">
+      <div class="stat">
+        <h2 class="count" data-target="84">0</h2>
+        <p>Happy Customers</p>
+      </div>
+      <div class="stat">
+        <h2 class="count" data-target="78">0</h2>
+        <p>Repeat Orders</p>
+      </div>
+      <div class="stat">
+        <h2 class="count" data-target="89">0</h2>
+        <p>Product Quality</p>
+      </div>
+      <div class="stat">
+        <h2 class="count" data-target="90">0</h2>
+        <p>Satisfaction</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="compare">
+    <div class="compare-container">
+      <h2>Why GTG is the #1 Choice</h2>
+      <table role="table" aria-label="Product comparison">
+        <thead>
+          <tr>
+            <th scope="col">Qualities</th>
+            <th scope="col" class="highlight">
+              <img src="assets/images/prod/white.png" alt="" loading="lazy">
+              <p>GTG</p>
+            </th>
+            <th scope="col">
+              <img src="assets/images/prod/scent2.png" alt="" loading="lazy">
+              <p>Arose</p>
+            </th>
+            <th scope="col">
+              <img src="assets/images/prod/orng-prod.png" alt="" loading="lazy">
+              <p>Bella</p>
+            </th>
+            <th scope="col">
+              <img src="assets/images/prod/flower-prod.png" alt="" loading="lazy">
+              <p>Daisies</p>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Potency Concentration</td>
+            <td class="highlight">10x</td>
+            <td>1x</td>
+            <td>1x</td>
+            <td>10x</td>
+          </tr>
+          <tr>
+            <td>Longevity</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/right.svg" alt="Yes" loading="lazy"></td>
+          </tr>
+          <tr>
+            <td>Sillage</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+          </tr>
+          <tr>
+            <td>Bottle Design Score</td>
+            <td class="highlight">9</td>
+            <td>5</td>
+            <td>6</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Blend and Harmony</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+          </tr>
+          <tr>
+            <td>Skin Compatibility</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+          </tr>
+          <tr>
+            <td>Scent Profile</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/right.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+          </tr>
+          <tr>
+            <td>Price vs. Quality</td>
+            <td class="highlight"><img src="assets/images/collect/right-fill.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/right.svg" alt="Yes" loading="lazy"></td>
+            <td><img src="assets/images/collect/wrong.svg" alt="No" loading="lazy"></td>
+            <td><img src="assets/images/collect/right.svg" alt="Yes" loading="lazy"></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="cta">Try It Risk-Free</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2>GTG</h2>
+        <div class="link-blocks">
+          <div class="block">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Fragrances</a></li>
+            </ul>
+          </div>
+          <div class="block">
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="block">
+            <ul class="social">
+              <li><a href="#"><img src="assets/images/footer/Vector.png" alt="" loading="lazy"> Facebook</a></li>
+              <li><a href="#"><img src="assets/images/footer/Instagram.png" alt="" loading="lazy"> Instagram</a></li>
+              <li><a href="#"><img src="assets/images/footer/X.png" alt="" loading="lazy"> X</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-right">
+        <p>Join our newsletter to stay updated.</p>
+        <form aria-label="Newsletter signup">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <small>By subscribing you agree to our policy.</small>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
