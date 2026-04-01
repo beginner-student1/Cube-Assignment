@@ -163,3 +163,11 @@ window.addEventListener("scroll", () => {
     started = true;
   }
 });
+
+// set default selected fragrance
+document.querySelectorAll(".fragrance img")[0].classList.add("active");
+selectFragrance("f1");
+
+document.querySelector(".menu-btn").onclick = () => {
+  document.querySelector(".nav").classList.toggle("active");
+};

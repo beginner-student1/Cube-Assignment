@@ -1,10 +1,11 @@
 /* GLOBAL FIX */
 * {
   box-sizing: border-box;
-  overflow-x: hidden;
+  /* overflow-x: hidden; */
 }
 
 body {
+  overflow-x: hidden;
   font-family: Arial;
   margin: 0;
 }
@@ -662,6 +663,38 @@ footer {
     left: 0;
     background: white;
     width: 100%;
+    padding: 20px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+}
+
+.fragrance img.active {
+  border: 2px solid #016630;
+  border-radius: 8px;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 70px;
+    width: 100%;
+    left: 0;
     padding: 20px;
   }
 
